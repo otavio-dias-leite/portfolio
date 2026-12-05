@@ -1,4 +1,4 @@
 ---
-title: "Engenharia, computação e sistemas embarcados."
-description: "Formação técnica e acadêmica, projetos práticos e experimentos de desenvolvimento com participação humana e apoio de diferentes IAs."
+title: "Segurança da Informação · Redes · Sistemas"
+description: "Trajetória técnica e acadêmica, projetos de redes e estudos em segurança da informação, Linux e programação."
 ---
