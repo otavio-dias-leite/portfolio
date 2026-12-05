@@ -1,11 +1,11 @@
 ---
 title: "Laboratório Virtual de Redes e Telecomunicações"
 date: 2026-10-28
-description: "Projeto da Feira Saber Fazer Saber do IFF para experimentação com topologias de rede e firmware de roteadores."
-tags: ["redes", "acadêmico", "IFF"]
+description: "Laboratório acadêmico para explorar topologias, firmware de roteadores e fundamentos de redes — conhecimentos essenciais para estudar segurança da informação."
+tags: ["redes", "telecomunicações", "firmware", "infraestrutura", "fundamentos de cibersegurança", "IFF"]
 weight: 1
 project_label: "IFF · FEIRA SABER FAZER SABER"
-project_type: "PROJETO ACADÊMICO"
+project_type: "REDES E INFRAESTRUTURA"
 ---
 
 ## Visão geral do projeto
@@ -16,8 +16,14 @@ Desenvolvido para a Feira Saber Fazer Saber do IFF, este projeto apresenta um la
 
 - Emular dispositivos de rede por meio de firmware de roteadores.
 - Montar e configurar topologias de rede em um ambiente virtual.
-- Testar configurações de rede e observar a comunicação entre dispositivos interconectados.
-- Estudar conceitos de redes por meio de configuração e experimentação prática.
+- Testar configurações e observar a comunicação entre dispositivos interconectados.
+- Estudar serviços, protocolos e fundamentos de infraestrutura de redes.
+
+## Relação com Segurança da Informação
+
+Compreender redes e seus componentes é uma etapa fundamental para estudar segurança da informação. O laboratório oferece uma base acadêmica para aprofundar, futuramente, temas como segmentação, análise de tráfego, exposição de serviços e hardening de equipamentos.
+
+Este projeto é um ambiente educacional de redes. Não representa uma auditoria, um teste de intrusão ou uma avaliação de segurança realizada em uma infraestrutura real.
 
 ## Contexto acadêmico
 
