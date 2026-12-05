@@ -1,7 +1,7 @@
 baseURL="https://otavio-dias-leite.github.io/portfolio/"
 languageCode="pt-br"
-title="Otávio Dias Leite — Portfólio"
+title="Otávio Dias Leite — Segurança da Informação"
 enableRobotsTXT=true
 [params]
-description="Portfólio de formação e projetos em eletrotécnica, engenharia elétrica, computação e sistemas embarcados, incluindo um experimento de desenvolvimento assistido por IA."
+description="Portfólio técnico com projetos acadêmicos em redes, sistemas, hardware e estudos em segurança da informação."
 blogURL="https://otavio-dias-leite.github.io/blog/"
