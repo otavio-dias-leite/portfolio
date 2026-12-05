@@ -1,4 +1,4 @@
 ---
-title: "Trabalhos selecionados"
-description: "Projetos desenvolvidos e apresentados na Feira Saber Fazer Saber do IFF."
+title: "Projetos e laboratórios"
+description: "Projetos acadêmicos e experimentos técnicos em redes, sistemas, automação e monitoramento — base para estudos em segurança da informação."
 ---
